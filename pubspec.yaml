@@ -1,14 +1,23 @@
 name: flutter_spotify_clone
 description: "A new Flutter project."
-publish_to: 'none'
+publish_to: "none"
 version: 0.1.0+1
 
 environment:
   sdk: ^3.11.5
 
 dependencies:
+  dartz: ^0.10.1
   flutter:
     sdk: flutter
+  # cupertino_icons: ^1.0.2
+  # flutter_svg:
+  flutter_bloc: ^9.1.1
+  flutter_svg: ^2.2.4
+  get_it: ^9.2.1
+  hydrated_bloc: ^11.0.0
+  path_provider: ^2.1.5
+  supabase_flutter: ^2.12.4
 
 dev_dependencies:
   flutter_test:
@@ -17,3 +26,20 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/fonts/
+    - assets/images/
+    - assets/vectors/
+  fonts:
+    - family: Satoshi
+      fonts:
+        - asset: assets/fonts/Satoshi-Black.ttf
+          weight: 900
+        - asset: assets/fonts/Satoshi-Bold.ttf
+          weight: 600
+        - asset: assets/fonts/Satoshi-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Satoshi-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Satoshi-Light.ttf
+          weight: 300
